@@ -2,7 +2,12 @@
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'agro-green': '#1f7a3a',
+        'agro-yellow': '#f6c85f'
+      }
+    }
   },
   plugins: [],
 }

@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-html, body, #root {
-  height: 100%;
+/* Small helpers */
+.container {
+  max-width: 1200px;
+}
+
+/* Hero gradient overlay tweak */
+.hero-bg {
+  background-position: center;
+  background-size: cover;
 }

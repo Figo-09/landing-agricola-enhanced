@@ -1,15 +1,40 @@
-# Landing Agrícola
+# Landing Agrícola (Enhanced)
 
-Proyecto: Landing Page para empresa productora y distribuidora de productos agrícolas.
+Proyecto React + Vite + TailwindCSS listo para desarrollar y desplegar.
 
-## Scripts
-- `npm install` -> instala dependencias
-- `npm run dev` -> arranca servidor de desarrollo (http://localhost:5173)
-- `npm run build` -> genera build de producción
-- `npm run preview` -> sirve el build localmente
+## Qué incluye
+- Diseño mejorado (hero, productos, modelo de mercado, testimonios, CTA, footer)
+- Animaciones con Framer Motion
+- Iconos con Lucide
+- TailwindCSS configurado
+- `vercel.json` configurado para servir `dist` como static site
 
-## Deploy rápido a Vercel
-1. Subir repo a GitHub.
-2. Crear cuenta en https://vercel.com y conectar GitHub.
-3. Importar el repositorio y desplegar (Vercel detecta Vite automáticamente).
+## Uso local
+1. Descomprime y entra al proyecto:
+   ```
+   cd landing-agricola-enhanced
+   ```
+2. Instala dependencias:
+   ```
+   npm install
+   ```
+3. Ejecuta en desarrollo:
+   ```
+   npm run dev
+   ```
+   Abre: http://localhost:5173
+
+4. Genera la versión de producción:
+   ```
+   npm run build
+   ```
+   La carpeta `dist/` quedará lista.
+
+## Nota sobre deploy (Vercel)
+Hemos incluido `vercel.json` con `"outputDirectory": "dist"` para que Vercel sirva la carpeta `dist`.  
+Si tu proyecto sigue mostrando errores de permisos al ejecutar `vite build` en Vercel, sigue esta recomendación:
+- Ejecuta `npm run build` localmente y luego despliega la carpeta `dist/` manualmente (Netlify drag & drop o subir `dist` a un branch con GitHub Pages).
+- Alternativa: usa Netlify (arrastrar `dist/` en Deploy) o configurar Vercel para "Other" framework y Output Directory `dist`.
+
+Si quieres, te guío paso a paso para desplegar en Vercel o Netlify.
 
